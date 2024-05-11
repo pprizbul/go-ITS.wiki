@@ -16,6 +16,8 @@ ASN.1 types to Golang types:
 
 Other types weren't implemented. It is based on standard Golang asn1 package. INTEGER values need to be decoded to int type, even though specified range is only positive numbers, so uint type could be used. Golang doesn't have build in enum type, there is one defined in asn1 package, but it is expressed as int anyways, so it's not used.
 
+asn1 Golang package: https://pkg.go.dev/encoding/asn1
+
 # CDD
 CDD (Common Data Dictionary) is implemented based on CDD/CDD.asn file.
 
