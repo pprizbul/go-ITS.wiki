@@ -42,5 +42,5 @@ Encoding and decoding is done with DER, not PER as specified in documents and st
 For more information, again refer to asn1 Golang package: https://pkg.go.dev/encoding/asn1
 
 # Utils
-Package that converts between integer and float values. Official ASN.1 files describes every numeric type as INTEGER, and specifie in what unit it is, e.g. latitude is INTEGER as 10^-7 degree
+Package that converts between integer and float values. Official ASN.1 files describes every numeric type as INTEGER, and specifie in what unit it is, e.g. latitude is INTEGER as 10^-7 degree. Funtions in this package are for these conversion.
 
